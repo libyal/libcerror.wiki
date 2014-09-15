@@ -12,7 +12,7 @@ Or directly packaged with different package managers:
 
 # Getting the source
 ## Source package
-To retrieve the source package go to the [downloads](https://googledrive.com/host/0B3fBvzttpiiSem41RXpvQkIyZlU/) page and download the file named:
+To retrieve the source package go to the [downloads](https://googledrive.com/host/0B3fBvzttpiiSV2xnMTZjSk5WVTg/) page and download the file named:
 ```
 libcerror-alpha-<version>.tar.gz
 ```
