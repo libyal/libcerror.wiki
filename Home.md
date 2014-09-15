@@ -1,4 +1,5 @@
 libcerror is a library for cross-platform C error functions.
 
 For more information see:
-  * [How to build from source](https://github.com/libyal/libcerror/wiki/Building)
+* [How to build from source](https://github.com/libyal/libcerror/wiki/Building)
+
