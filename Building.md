@@ -432,7 +432,7 @@ cp AUTHORS COPYING NEWS README $PWD/tmp/usr/share/doc/libcerror
 
 To create the package (directory):
 ```
-pkgbuild --root $PWD/tmp --identifier com.google.code.p.libcerror --version <version> --ownership recommended ../libcerror-<version>.pkg
+pkgbuild --root $PWD/tmp --identifier com.github.libyal.libcerror --version <version> --ownership recommended ../libcerror-<version>.pkg
 ```
 
 To create a distributable disk image:
