@@ -7,7 +7,7 @@ The libcerror source code can be build with different compilers:
 
 Or directly packaged with different package managers:
 * Using Debian package tools (DEB)
-* Using !RedHat package tools (RPM)
+* Using RedHat package tools (RPM)
 * Using Mac OS X pkgbuild
 
 # Getting the source
