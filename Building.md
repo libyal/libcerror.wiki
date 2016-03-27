@@ -16,12 +16,12 @@ Or directly packaged with different package managers:
 ## Source package
 To retrieve the source package go to the [downloads](https://github.com/libyal/libcerror/releases) page and download the file named:
 ```
-libcerror-alpha-<version>.tar.gz
+libcerror-beta-<version>.tar.gz
 ```
 
 To extract the source package run:
 ```
-tar xfv libcerror-alpha-<version>.tar.gz
+tar xfv libcerror-beta-<version>.tar.gz
 ```
 
 This will create the source directory:
@@ -61,6 +61,17 @@ Install the following packages:
 ```
 sudo port install autoconf automake gettext libtool pkgconfig
 ```
+
+### Microsoft Visual Studio
+Since Microsoft Visual Studio does not come with a Unix shell or equivalent you'll need to use the Windows PowerShell scripts instead:
+```
+git clone https://github.com/libyal/libcerror.git
+cd libcerror\
+.\synclibs.ps1
+.\autogen.ps1
+```
+
+Check "appveyor.yml" to make sure there are additional PowerShell scripts you need to run.
 
 # Using GNU Compiler Collection (GCC)
 
@@ -258,7 +269,7 @@ mount C:\\MinGW /mingw
 
 To build use:
 ```
-tar xfv libcerror-alpha-<version>.tar.gz
+tar xfv libcerror-beta-<version>.tar.gz
 cd libcerror-<version>/
 CPPFLAGS=-DWINVER=0x0501 ./configure --prefix=/mingw
 make
@@ -410,7 +421,7 @@ yum install rpm-build []
 
 To build:
 ```
-mv libcerror-alpha-<version>.tar.gz libcerror-<version>.tar.gz
+mv libcerror-beta-<version>.tar.gz libcerror-<version>.tar.gz
 rpmbuild -ta libcerror-<version>.tar.gz
 ```
 

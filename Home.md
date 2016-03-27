@@ -2,7 +2,8 @@ libcerror is a library for cross-platform C error functions.
 
 Project information:
 
-* Status: alpha
+
+* Status: beta
 * Licence: LGPLv3+
 
 For more information see:
