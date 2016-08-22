@@ -1,25 +1,28 @@
+# Read first
+GitHub will offer you the download options "Source code (zip)" and "Source code (tar.gz)". These are copies of the source, as-is, in the git repository and not suited for distribution. Instead it is highly recommend to use the provided [source distribution package](Building#source-distribution-package), which contains all the necessary dependencies.
+
 # Introduction
 The libcerror source code can be build with different compilers:
 
-* Using GNU Compiler Collection (GCC)
-  * Using Cygwin
-* Using Minimalist GNU for Windows (MinGW)
-* Using Microsoft Visual Studio
+* [Using GNU Compiler Collection (GCC)](Building#using-gnu-compiler-collection-gcc)
+  * [Using Cygwin](Building#cygwin)
+* [Using Minimalist GNU for Windows (MinGW)](Building#using-minimalist-gnu-for-windows-mingw)
+* [Using Microsoft Visual Studio](Building#using-microsoft-visual-studio)
 
 Or directly packaged with different package managers:
 
-* Using Debian package tools (DEB)
-* Using RedHat package tools (RPM)
-* Using Mac OS X pkgbuild
+* [Using Debian package tools (DEB)](Building#using-debian-package-tools-deb)
+* [Using RedHat package tools (RPM)](Building#using-redhat-package-tools-rpm)
+* [Using Mac OS X pkgbuild](Building#using-mac-os-x-pkgbuild)
 
 # Getting the source
-## Source package
-To retrieve the source package go to the [downloads](https://github.com/libyal/libcerror/releases) page and download the file named:
+## Source distribution package
+To retrieve the source distribution package go to the [downloads](https://github.com/libyal/libcerror/releases) page and download the file named:
 ```
 libcerror-beta-<version>.tar.gz
 ```
 
-To extract the source package run:
+To extract the source distribution package run:
 ```
 tar xfv libcerror-beta-<version>.tar.gz
 ```
@@ -32,7 +35,7 @@ libcerror-<version>
 ## Git
 **Note that the git repository holds the development version of the source code.**
 
-**If you are not developing it is recommended that you download a source package instead.**
+**If you are not developing it is recommended that you download a source distribution package instead.**
 
 To retrieve the source from the git repository make sure to install:
 
@@ -54,6 +57,12 @@ cd libcerror/
 ```
 
 The source from the git repository will not work without synchronizing the library dependencies "./synclibs.sh" and having the autotools generate the necessary files "./autogen.sh".
+
+### Debian/Ubuntu
+On Debian based Linux distributions such as Ubuntu install the following packages:
+```
+sudo apt install autoconf automake autopoint libtool pkg-config
+```
 
 ### Mac OS X
 On Mac OS X the XCode command line tools no longer provide the autotools you can obtain them e.g. via [MacPorts](https://www.macports.org/).
@@ -391,7 +400,7 @@ sh msvscpp/scripts/vs2010_x64.sh
 
 To build libcerror using the Debian package tools make sure you have the following packages installed:
 ```
-sudo apt-get install build-essential debhelper fakeroot autotools-dev []
+sudo apt-get install build-essential debhelper fakeroot autotools-dev 
 ```
 
 If you downloaded the source using git make sure to run ./configure at least once to generate the dpkg packaging files.
@@ -416,7 +425,7 @@ sudo dpkg -i libcerror_<version>-1_<arch>.deb
 # Using RedHat package tools (RPM)
 To build libcerror using the RedHat package tools make sure you have the following packages installed:
 ```
-yum install rpm-build []
+yum install rpm-build 
 ```
 
 To build:
@@ -437,12 +446,12 @@ To install, e.g. the library:
 sudo rpm -ivh libcerror-<version>-1.<arch>.rpm
 ```
 
-# Mac OS X package
+# Using Mac OS X pkgbuild
 pkgbuild can be used to create a Mac OS X package.
 
 The following instructions show how to build libcerror.pkg and libcerror.dmg from the command line.
 
-First build libcerror with Python-bindings:
+First build libcerror:
 ```
 ./configure --prefix=/usr
 make
