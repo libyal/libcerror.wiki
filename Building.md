@@ -13,7 +13,7 @@ Or directly packaged with different package managers:
 
 * [Using Debian package tools (DEB)](Building#using-debian-package-tools-deb)
 * [Using RedHat package tools (RPM)](Building#using-redhat-package-tools-rpm)
-* [Using Mac OS X pkgbuild](Building#using-mac-os-x-pkgbuild)
+* [Using macOS pkgbuild](Building#using-macos-pkgbuild)
 
 # Getting the source
 ## Source distribution package
@@ -47,7 +47,6 @@ To retrieve the source from the git repository make sure to install:
 * libtoolize
 * pkg-config
 
-
 To download and prepare the source for building run:
 ```
 git clone https://github.com/libyal/libcerror.git
@@ -64,8 +63,8 @@ On Debian based Linux distributions such as Ubuntu install the following package
 sudo apt install autoconf automake autopoint libtool pkg-config
 ```
 
-### Mac OS X
-On Mac OS X the XCode command line tools no longer provide the autotools you can obtain them e.g. via [MacPorts](https://www.macports.org/).
+### macOS
+On macOS the XCode command line tools no longer provide the autotools you can obtain them e.g. via [MacPorts](https://www.macports.org/).
 Install the following packages:
 ```
 sudo port install autoconf automake gettext libtool pkgconfig
@@ -87,7 +86,7 @@ Check "appveyor.yml" to make sure there are additional PowerShell scripts you ne
 Before you build the libcerror source code using the GNU Compiler Collection (GCC) you'll need to have compilation and build tools installed.
 
 * On a Linux system make sure you have build-essential (Debian-based) or the Development Tools (RedHat-based) packages installed.
-* On a Mac OS X system make sure you have XCode (with command line tools) or MacPorts (or equivalent) installed.
+* On a macOS system make sure you have XCode (with command line tools) or MacPorts (or equivalent) installed.
 
 To build the libcerror source code change into the source directory and run the following commands:
 ```
@@ -129,7 +128,6 @@ If you want to use Cygwin to build libcerror make sure to have the following pac
 * make
 * pkg-config
 
-
 After following the GNU Compiler Collection (GCC) build instructions you should end up with the following DLL:
 ```
 libcerror/.libs/cygcerror-0.dll
@@ -143,9 +141,9 @@ To be able to use the DLL on other systems than the build system you'll also nee
 
 * cygwin1.dll
 
-## Mac OS X
+## macOS
 ### Universal binary
-With XCode you can build a Mac OS X universal binary to run on multiple architectures. The supported architectures and exact command differs per version of Mac OS X.
+With XCode you can build a macOS universal binary to run on multiple architectures. The supported architectures and exact command differs per version of macOS.
 
 #### Mac OS X 10.4
 E.g. on Mac OS X 10.4 to build an PPC and Intel 32-bit multi binary, run the following commands:
@@ -358,10 +356,10 @@ To be able to use the DLL on other systems than the build system you'll also nee
 To build a 64-bit version of libcerror with Microsoft Visual Studio
 express you'll need at least the 2010 version.
 
-### Microsoft Visual Studio 2010 and later
+### Microsoft Visual Studio express 2010 and later
 First make sure to enabling 64-bit compilation support on Microsoft Visual
-Studio. For Visual Studio 2010 this can be a tedious process, some relevant
-links:
+Studio. For Visual Studio 2010 express this can be a tedious process, some
+relevant links:
 
 * http://msdn.microsoft.com/en-us/library/vstudio/9yb4317s(v=vs.100).aspx
 * http://support.microsoft.com/kb/2519277
@@ -384,9 +382,9 @@ Additionally for every project change:
 Configuration Properties -> General -> Platform Toolset
 ```
 
-Into "Windows7.1SDK"
+Into "Windows7.1SDK" or equivalent.
 
-#### msvscpp-convert script
+### msvscpp-convert script
 
 If you've Python installed on your Visual Studio build machine you can try
 running [msvscpp-convert](https://github.com/libyal/vstools/wiki/msvscpp-convert-script)
@@ -399,6 +397,7 @@ msvscpp-convert.py --extend-with-x64 --output-format 2010 msvscpp\libcerror.sln
 
 This will create a subdirectory named vs2010 which contains the Visual Studio
 2010 solution files.
+
 # Using Debian package tools (DEB)
 
 To build libcerror using the Debian package tools make sure you have the following packages installed:
@@ -449,8 +448,8 @@ To install, e.g. the library:
 sudo rpm -ivh libcerror-<version>-1.<arch>.rpm
 ```
 
-# Using Mac OS X pkgbuild
-pkgbuild can be used to create a Mac OS X package.
+# Using macOS pkgbuild
+pkgbuild can be used to create a macOS package.
 
 The following instructions show how to build libcerror.pkg and libcerror.dmg from the command line.
 
