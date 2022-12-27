@@ -17,20 +17,26 @@ Or directly packaged with different package managers:
 
 # Getting the source
 ## Source distribution package
+
 To retrieve the source distribution package go to the [downloads](https://github.com/libyal/libcerror/releases) page and download the file named:
+
 ```
 libcerror-beta-<version>.tar.gz
 ```
 
 To extract the source distribution package run:
+
 ```
 tar xfv libcerror-beta-<version>.tar.gz
 ```
 
 This will create the source directory:
+
 ```
 libcerror-<version>
 ```
+
+### Verification
 
 The source distribution package can be verified with the corresponding .asc file:
 
